@@ -2,7 +2,7 @@
 
 Aplicação que importa a planilha da MMC da Schulz S.A., higieniza os dados, grava no banco SQLite, consulta as medições com JOIN e emite o certificado de calibração com o resultado final **APROVADO / REPROVADO**.
 
-## Requerimentos
+## Dependências
 - openpyxl>=3.1
 - pyinstaller>=6.0
 
@@ -19,7 +19,6 @@ Aplicação que importa a planilha da MMC da Schulz S.A., higieniza os dados, gr
 | `database/` | Conexão SQLite e DAOs da AV 03. |
 | `planilha_schulz.xlsx` | Planilha de entrada (Dispositivo de controle — abas Registro e Importação). |
 | `build_script.bat` | Gera o `Schulz_Calibracao.exe` no Windows. |
-| `requirements.txt` | Dependências (`openpyxl`, `pyinstaller`). |
 
 ## Como executar pelo VS Code
 
