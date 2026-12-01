@@ -20,3 +20,11 @@ env/
 # Configuracoes locais de editores
 .vscode/
 .idea/
+# Build do PyInstaller (o .exe vai no ZIP do AVA, nao no Git)
+build/
+dist/
+*.spec
+build_log.txt
+
+# Certificados gerados em testes locais
+resultados/

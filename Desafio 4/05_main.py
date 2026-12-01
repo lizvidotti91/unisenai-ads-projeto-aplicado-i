@@ -32,8 +32,10 @@ def main():
             banco.criar_tabelas()
             print("[OK] Tabelas criadas no SQLite.\n")
 
-            # Chama o 07_gerador_certificado para executar a ingestao e exibir o relatorio
-            gerador_certificado.executar_ingestao_e_relatorio(banco, CAMINHO_PLANILHA)
+            resumo = gerador_certificado.executar_ingestao_e_relatorio(banco, CAMINHO_PLANILHA)
+
+            resultado_calibracao = importlib.import_module("08_resultado_calibracao")
+            resultado_calibracao.exibir_resultado_final(banco, resumo["equipamento_tag"])
 
             print("\nImportacao concluida com sucesso.")
 
