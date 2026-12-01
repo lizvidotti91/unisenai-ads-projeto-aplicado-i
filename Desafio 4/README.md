@@ -2,10 +2,12 @@
 
 Aplicação que importa a planilha da MMC da Schulz S.A., higieniza os dados, grava no banco SQLite, consulta as medições com JOIN e emite o certificado de calibração com o resultado final **APROVADO / REPROVADO**.
 
+## Manual do usuário
+`[MVP Manual Final](./09_mvp_final_manual.md)`
+
 ## Dependências
 - openpyxl>=3.1
 - pyinstaller>=6.0
-
 
 ## Estrutura
 
