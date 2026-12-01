@@ -75,7 +75,7 @@ class IngestaoService:
             "data": None,
             "solicitante": None,
             "metrologista": None,
-            "padrao_codigo": "MMC-500.008",
+            "padrao_codigo": "MMC-500.011",  # aba Padroes: 500.011 Contura G2, Carl Zeiss, serie 502390
             "tag": None,
             "denominacao": "Dispositivo de Controle",
             "fabricante": None,
