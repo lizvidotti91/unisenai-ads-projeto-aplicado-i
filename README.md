@@ -34,6 +34,10 @@
     - `planilha_schulz.xlsx`: Planilha de entrada (Dispositivo de controle — abas Registro e Importação)
     - `build_script.bat`: Gera o `Schulz_Calibracao.exe` no Windows
 
+* [**Desafio 05 - Pitch Técnico-Comercial e Demonstração Executiva em Vídeo: Solução Automatizada de Emissão de Certificados de Calibração**](./Desafio%205/)
+    - `09_pitch_schulz.pdf e .pptx`: Slides estruturados conforme: problema, proposta de valor, arquitetura, evidências de tela, ganhos operacionais e roadmap
+    - `10_roteiro_pitch_video.md`: Documento contendo link do vídeo pitch no YouTube, o link do repositório GiHub final consolidado, a divisão de papeis dos integrantes na apresentação e o roteiro resumido do pitch.
+
 ## Tecnologias Utilizadas
 * **SGBD:** SQLite
 * **Linguagem SQL:** DDL (Data Definition Language)
