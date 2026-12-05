@@ -45,7 +45,10 @@
 ## 4. Roteiro da Demonstração em Vídeo (5 a 10 minutos)
 
 1. **Abertura e Problema (00:00 – 01:00 | Gabriela):** Apresentação da equipe e exposição dos gargalos do fluxo manual de calibração da Schulz S.A. sobre os slides iniciais.
-2. **Estrutura do Projeto e Repositório (01:00 – 02:30 | Elisete):** Navegação pelo repositório consolidado no GitHub, destacando a evolução incremental do projeto e a arquitetura modular em Python (`entidade/`, `database/`, `service/` e `07_gerador_certificado.py`).
+2. **Estrutura do Projeto e Repositório (01:00 – 02:30 | Elisete):** Navegação pelo repositório consolidado no GitHub (`Desafio 1` ao `Desafio 5`), detalhando a arquitetura em camadas inspirada no MVC:
+   * **Model (`entidade/` e `database/`):** Classes de domínio (`TecnicoSolicitante`, `Equipamento`, `Medicao`), conexão SQLite (`ConexaoBanco`) e DAOs.
+   * **Service (`service/`):** Regras de negócio isoladas para ETL/higienização (`IngestaoService`) e cálculo determinístico de tolerâncias (`CalibracaoService`).
+   * **Controller e View (`05_main.py`, `07_gerador_certificado.py` e `08_resultado_calibracao.py`):** Orquestração do fluxo, relatórios analíticos no terminal, interface gráfica e emissão do certificado final.
 3. **Execução ao Vivo do Aplicativo (02:30 – 04:00 | Julio):** Abertura do executável `Schulz_Calibracao.exe` diretamente no Windows (sem necessidade de IDE ou terminal), demonstrando a usabilidade para o operador final.
 4. **Saneamento de Dados e Banco SQLite (04:00 – 06:00 | Caio):** Importação de uma planilha contendo inconsistências propositais (vírgulas decimais, espaços/acentos, falhas de célula e características duplicadas) e inspeção das tabelas no *DB Browser for SQLite* comprovando a limpeza e integridade relacional.
 5. **Cenários APROVADO e REPROVADO (06:00 – 07:30 | Julio):** Processamento da planilha real da Schulz (resultado `REPROVADO`, com 8 características aprovadas e 6 reprovadas) e da planilha de conformidade (resultado `APROVADO`, 14 de 14), exibindo os certificados finais gerados.
